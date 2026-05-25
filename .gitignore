@@ -1,0 +1,34 @@
+# Local app state
+config.json
+*.log
+
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+
+# Wails generated artifacts
+build/bin/
+frontend/dist/
+frontend/wailsjs/
+frontend/package.json.md5
+
+# Frontend dependencies and caches
+frontend/node_modules/
+node_modules/
+.vite/
+.cache/
+
+# Temporary icon/debug exports
+build/*
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
